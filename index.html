@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+
+  <title>Mantenimiento Grupal</title>
+
+  <!-- Favicon -->
+  <link
+    rel="icon"
+    type="image/png"
+    href="https://img.pikbest.com/origin/09/34/74/75ipIkbEsTMcB.png!w700wp"
+  >
+
+  <link rel="apple-touch-icon"
+    href="https://img.pikbest.com/origin/09/34/74/75ipIkbEsTMcB.png!w700wp"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <div class="brand">
+  <img
+    src="https://img.pikbest.com/origin/09/34/74/75ipIkbEsTMcB.png!w700wp"
+    alt="Logo"
+    class="brand-logo"
+  >
+
+  <div>
+    <strong>Control Operativo 360</strong>
+    <small>Panel de mantenimientos</small>
+  </div>
+</div>
+
+      <nav class="nav-list" id="sideNav">
+        <button class="nav-item active" data-view="dashboard" type="button" title="Dashboard"><b>Dashboard</b></button>
+        <button class="nav-item" data-view="checklists" type="button" title="Checklists"><b>Checklists</b></button>
+        <button class="nav-item" data-view="problemas" type="button" title="Problemas"><b>Problemas</b></button>
+        <button class="nav-item" data-view="personal" type="button" title="Personal"><b>Personal</b></button>
+        <button class="nav-item" data-view="lugares" type="button" title="Lugares"><b>Lugares</b></button>
+        <button class="nav-item" data-view="tareas" type="button" title="Tareas"><b>Tareas</b></button>
+        <button class="nav-item" data-view="categorias" type="button" title="Categorías"><b>Categorías</b></button>
+      </nav>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="viewEyebrow">Panel operativo</p>
+          <h1 id="viewTitle">Dashboard</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="connection" id="connectionStatus"><i></i> Verificando</span>
+          <button class="btn ghost" id="syncBtn" type="button">Sincronizar</button>
+        </div>
+      </header>
+
+      <main class="content" id="app" tabindex="-1">
+        <section class="loading-state">
+          <div class="skeleton wide"></div>
+          <div class="skeleton-grid">
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navegación móvil">
+    <button class="nav-item active" data-view="dashboard" type="button"><span>IN</span><b>Inicio</b></button>
+    <button class="nav-item" data-view="checklists" type="button"><span>OK</span><b>Checks</b></button>
+    <button class="nav-item" data-view="problemas" type="button"><span>!</span><b>Problemas</b></button>
+    <button class="nav-item" data-view="personal" type="button"><span>PE</span><b>Equipo</b></button>
+    <button class="nav-item" data-view="lugares" type="button"><span>LU</span><b>Lugares</b></button>
+  </nav>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="presentation">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">Formulario</h2>
+        <button class="icon-btn" id="modalClose" type="button" aria-label="Cerrar">×</button>
+      </div>
+      <form id="modalForm" class="form-grid"></form>
+    </section>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
